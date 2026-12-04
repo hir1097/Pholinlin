@@ -461,7 +461,7 @@ const IS_DELIVERY_ENABLED = true;
 
 // --- 公寓配送配置 ---
 const ROOM_DELIVERY_START = 9; 
-const ROOM_DELIVERY_END = 13;   
+const ROOM_DELIVERY_END = 14;   
 const DELIVERY_FEE = 0.5;       
 const MIN_ROOM_AMOUNT = 2.0;    
 
@@ -582,6 +582,7 @@ const EXTRA_EGG_GREEN = { id: 904, name: { zh: "加購蔥蛋", en: "Add Scallion
 const EXTRA_BAGUETTE = { id: 905, name: { zh: "加購短法棍(2個)", en: "Add Short Baguette (2 pcs)", km: "បន្ថែមនំបុ័ង (2)", vi: "Thêm bánh mì ngắn (2 cái)", ja: "ミニバゲット(2個)追加", ko: "미니 바게토(2개) 추가" }, price: 0.5, img: "img/IMG_2583.PNG" };
 const EXTRA_BEEF = { id: 906, name: { zh: "加購牛肉", en: "Add Beef", km: "បន្ថែមសាច់គោ", vi: "Thêm thịt bò", ja: "牛肉追加", ko: "소고기 추가" }, price: 1.0, img: "img/NO.png" };
 const EXTRA_MEATBALL = { id: 907, name: { zh: "加購牛肉丸", en: "Add Beef Meatballs", km: "បន្ថែមប្រហិតសាច់គោ", vi: "Thêm bò viên", ja: "牛肉団子追加", ko: "소고기 완자 추가" }, price: 1.0, img: "img/NO.png" };
+const EXTRA_SPRING_ROLL = { id: 909, name: { zh: "加購炸春捲", en: "Add Fried Spring Roll", km: "បន្ថែមណែមចៀន", vi: "Thêm chả giò chiên", ja: "揚げ春巻き追加", ko: "튀김 춘권 추가" }, price: 0.75, img: "img/SPRING_ROLL.png" };
 const SWAP_EGG = { id: 908, isSwap: true, name: { zh: "🔥 煎蛋換蔥蛋 (限飯類)", en: "🔥 Swap Fried Egg for Scallion Omelet", km: "🔥 ដូរពងទាចៀនទៅពងទាចៀនស្លឹកខ្ទឹម", vi: "🔥 Đổi trứng chiên thành trứng hành", ja: "🔥 目玉焼きをネギ入り卵焼きに変更", ko: "🔥 계란후라이를 파계란말이로 변경" }, price: 0, img: "img/segg.png" };
 const EXTRA_COFFEE = { id: 1001, name: { zh: "加購越南煉乳咖啡", en: "Add VN Coffee w/ Milk", km: "បន្ថែមការហ្វេទឹកដោះគោ", vi: "Thêm cà phê sữa đá", ja: "ベトナムミルクコーヒー追加", ko: "베트남 연유커피 추가" }, price: 1, img: "img/MILKCOFEE.png" };
 const EXTRA_LEMON_TEA = { id: 1003, name: { zh: "加購檸檬茶", en: "Add Lemon Tea", km: "បន្ថែមតែក្រូចឆ្មា", vi: "Thêm trà chanh", ja: "レモンティー追加", ko: "레몬티 추가" }, price: 1, img: "img/LEMON_TEA.png" };
@@ -597,7 +598,7 @@ const menuData = [
             { id: 104, name: { zh: "A4.越南牛肉湯泡麵", en: "A4.Beef Soup with Instant Noodle", km: "A4.ហ្វឺមីសាច់គោ", vi: "A4.Phở mì bò", ja: "A4.牛肉スープのインスタント麺", ko: "A4.소고기 국물 라면" }, price: 3, img: "img/IMG_2263.PNG" },
             { id: 105, name: { zh: "A5.越南牛肉湯泡飯", en: "A5.Beef Soup with Rice", km: "A5.បាយស៊ុបសាច់គោ", vi: "A5.Phở cơm bò", ja: "A5.牛肉クッパ風ライス", ko: "A5.소고기 국밥" }, price: 3, img: "img/IMG_2263.PNG" },
             { id: 106, name: { zh: "A6.越南牛肉粉絲", en: "A6.Beef Soup with Glass Noodles", km: "A6.ហ្វឺមីសរសៃកញ្ចក់សាច់គោ", vi: "A6.Phở miến bò", ja: "A6.牛肉スープの春雨麺", ko: "A6.소고기 당면 국수" }, price: 3.5, img: "img/IMG_2263.PNG" },
-            EXTRA_BEEF, EXTRA_MEATBALL, EXTRA_CHICKEN, EXTRA_EGG, EXTRA_EGG_SOFT, EXTRA_EGG_GREEN, EXTRA_PLUM, EXTRA_COFFEE, EXTRA_LEMON_TEA
+            EXTRA_BEEF, EXTRA_MEATBALL, EXTRA_CHICKEN, EXTRA_SPRING_ROLL, EXTRA_EGG, EXTRA_EGG_SOFT, EXTRA_EGG_GREEN, EXTRA_PLUM, EXTRA_COFFEE, EXTRA_LEMON_TEA
         ]
     },
     {
@@ -608,7 +609,7 @@ const menuData = [
             { id: 203, name: { zh: "B3.高棉粿條湯泡麵", en: "B3.Khmer Instant Noodle Soup", km: "B3.មីគុយទាវ", vi: "B3.Hủ tiếu Khmer mì", ja: "B3.クメールスープのインスタント麺", ko: "B3.크메르 국물 라면" }, price: 2.5, img: "img/IMG_2258.PNG" },
             { id: 204, name: { zh: "B4.高棉粿條湯泡飯", en: "B4.Khmer Soup Rice", km: "B4.បាយស៊ុប", vi: "B4.Hủ tiếu Khmer cơm", ja: "B4.クメール風スープライス", ko: "B4.크메르 국밥" }, price: 2.5, img: "img/IMG_2258.PNG" },
             { id: 205, name: { zh: "B5.高棉粿條湯河粉", en: "B5.Khmer Soup Flat Noodles", km: "B5.គុយទាវសរសៃធំ", vi: "B5.Hủ tiếu Khmer bánh phở", ja: "B5.クメールスープのきしめん風ライスヌードル", ko: "B5.크메르 쌀국수(넓은면)" }, price: 2.5, img: "img/IMG_2258.PNG" },
-            EXTRA_BEEF, EXTRA_CHICKEN, EXTRA_EGG, EXTRA_EGG_SOFT, EXTRA_EGG_GREEN, EXTRA_PLUM, EXTRA_COFFEE, EXTRA_LEMON_TEA
+            EXTRA_BEEF, EXTRA_CHICKEN, EXTRA_SPRING_ROLL, EXTRA_EGG, EXTRA_EGG_SOFT, EXTRA_EGG_GREEN, EXTRA_PLUM, EXTRA_COFFEE, EXTRA_LEMON_TEA
         ]
     },
     {
@@ -617,7 +618,7 @@ const menuData = [
             { id: 301, name: { zh: "C1.柬式紅咖哩麵線", en: "C1.Red Curry Vermicelli", km: "C1.នំបញ្ចុកការី", vi: "C1.Bún cà ri", ja: "C1.レッドカレー細米粉麺", ko: "C1.레드카레 버미셀리 국수" }, price: 2, img: "img/IMG_2260.PNG" },
             { id: 302, name: { zh: "C2.柬式紅咖哩飯", en: "C2.Red Curry with Rice", km: "C2.បាយការីក្រហម", vi: "C2.Cơm cà ri", ja: "C2.レッドカレーライス", ko: "C2.레드카레 라이스" }, price: 2.5, img: "img/IMG_2260.PNG" },
             { id: 303, name: { zh: "C3.柬式紅咖哩法棍套餐", en: "C3.Red Curry with Baguette", km: "C3.នំបុ័ងការី", vi: "C3.Bánh mì cà ri", ja: "C3.レッドカレー＆バゲットセット", ko: "C3.레드카레 바게트 세트" }, price: 3.5, img: "img/IMG_2264.PNG" },
-            EXTRA_BAGUETTE, EXTRA_CHICKEN, EXTRA_EGG, EXTRA_EGG_SOFT, EXTRA_EGG_GREEN, EXTRA_PLUM, EXTRA_COFFEE, EXTRA_LEMON_TEA
+            EXTRA_BAGUETTE, EXTRA_CHICKEN, EXTRA_SPRING_ROLL, EXTRA_EGG, EXTRA_EGG_SOFT, EXTRA_EGG_GREEN, EXTRA_PLUM, EXTRA_COFFEE, EXTRA_LEMON_TEA
         ]
     },
     {
@@ -627,7 +628,7 @@ const menuData = [
             { id: 401, name: { zh: "D1.柬式米粉", en: "D1.Traditional Khmer Noodle", km: "D1.នំបញ្ចុកសម្លរប្រហើរ", vi: "D1.Bún Khmer truyền thống", ja: "D1.伝統クメール魚スープ生麺", ko: "D1.크메르 전통 生쌀국수" }, price: 1.5, img: "img/IMG_2257.PNG" },
             { id: 402, name: { zh: "D2.柬式米粉湯泡飯", en: "D2.Nom Banh Chok Soup with Rice", km: "D2.បាយស៊ុបនំបញ្ចុក", vi: "D2.Cơm súp Khmer", ja: "D2.クメール伝統スープライス", ko: "D2.크메르 전통 국밥" }, price: 1.5, img: "img/IMG_2257.PNG" },
             { id: 403, name: { zh: "D3.柬式米粉湯法棍", en: "D3.Nom Banh Chok with Baguette", km: "D3.នំបុ័ងនំបញ្ចុក", vi: "D3.Bánh mì súp Khmer", ja: "D3.クメール伝統スープ＆バゲット", ko: "D3.크메르 전통 바게트" }, price: 2.5, img: "img/IMG_2257set.PNG" },
-            EXTRA_BAGUETTE, EXTRA_BEEF, EXTRA_CHICKEN, EXTRA_EGG, EXTRA_EGG_SOFT, EXTRA_EGG_GREEN, EXTRA_PLUM, EXTRA_COFFEE, EXTRA_LEMON_TEA
+            EXTRA_BAGUETTE, EXTRA_BEEF, EXTRA_CHICKEN, EXTRA_SPRING_ROLL, EXTRA_EGG, EXTRA_EGG_SOFT, EXTRA_EGG_GREEN, EXTRA_PLUM, EXTRA_COFFEE, EXTRA_LEMON_TEA
         ]
     },
     {
@@ -639,7 +640,7 @@ const menuData = [
             { id: 504, name: { zh: "E4.經典牛肉湯泡飯", en: "E4.Classic Beef Soup Rice", km: "E4.បាយស៊ុបសាច់គោពិសេស", vi: "E4.Cơm súp bò đặc biệt", ja: "E4.定番牛肉スープライス", ko: "E4.클래식 소고기 국밥" }, price: 3.5, img: "img/IMG_2256.PNG" },
             { id: 505, name: { zh: "E5.經典牛肉湯河粉", en: "E5.Classic Beef Soup with Flat Rice Noodles", km: "E5.គុយទាវសាច់គោពិសេសសរសៃធំ", vi: "E5.Bún bò Huế bánh phở", ja: "E5.定番牛肉スープのきしめん風ライスヌードル", ko: "E5.클래식 소고기 쌀국수(넓은면)" }, price: 3.5, img: "img/IMG_2256.PNG" },
             { id: 506, name: { zh: "E6.經典牛肉湯粉絲", en: "E6.Classic Beef Soup with Glass Noodles", km: "E6.គុយទាវសាច់គោពិសេសសរសៃកញ្ចក់", vi: "E6.Bún bò Huế miến", ja: "E6.定番牛肉スープの春雨麺", ko: "E6.클래식 소고기 당면 국수" }, price: 4.0, img: "img/IMG_2256.PNG" },
-            EXTRA_BEEF, EXTRA_MEATBALL, EXTRA_CHICKEN, EXTRA_EGG, EXTRA_EGG_SOFT, EXTRA_EGG_GREEN, EXTRA_PLUM, EXTRA_COFFEE, EXTRA_LEMON_TEA
+            EXTRA_BEEF, EXTRA_MEATBALL, EXTRA_CHICKEN, EXTRA_SPRING_ROLL, EXTRA_EGG, EXTRA_EGG_SOFT, EXTRA_EGG_GREEN, EXTRA_PLUM, EXTRA_COFFEE, EXTRA_LEMON_TEA
         ]
     },
     {
@@ -650,7 +651,7 @@ const menuData = [
             { id: 603, name: { zh: "F3.越式蟹肉餅湯泡飯", en: "F3.Crab Pork Cake Soup Rice", km: "F3.បាយស៊ុបខ្យងក្តាម", vi: "F3.Cơm riêu cua", ja: "F3.カニ肉団子スープライス", ko: "F3.게살 완탕 국밥" }, price: 2.5, img: "img/IMG_3001.PNG" },
             { id: 604, name: { zh: "F4.越式蟹肉餅湯河粉", en: "F4.Crab Pork Cake Flat Noodles", km: "F4.គុយទាវសរសៃធំខ្យងក្តាម", vi: "F4.Bánh phở riêu cua", ja: "F4.カニ肉団子スープのきしめん風ライスヌードル", ko: "F4.게살 완탕 쌀국수(넓은면)" }, price: 2.5, img: "img/IMG_3001.PNG" },
             { id: 605, name: { zh: "F5.越式蟹肉餅湯粿條", en: "F5.Crab Pork Cake Khmer Noodles", km: "F5.គុយទាវស៊ុបខ្យងក្តាម", vi: "F5.Hủ tiếu riêu cua", ja: "F5.カニ肉団子スープのクメール風ヌードル", ko: "F5.게살 완탕 쌀국수" }, price: 2.5, img: "img/IMG_3001.PNG" },
-            EXTRA_CHICKEN, EXTRA_EGG, EXTRA_EGG_SOFT, EXTRA_EGG_GREEN, EXTRA_PLUM, EXTRA_COFFEE, EXTRA_LEMON_TEA
+            EXTRA_CHICKEN, EXTRA_SPRING_ROLL, EXTRA_EGG, EXTRA_EGG_SOFT, EXTRA_EGG_GREEN, EXTRA_PLUM, EXTRA_COFFEE, EXTRA_LEMON_TEA
         ]
     },
     {
@@ -659,7 +660,7 @@ const menuData = [
         items: [
             { id: 701, name: { zh: "G1.柬式紅咖哩法棍套餐", en: "G1.Red Curry with Baguette", km: "G1.នំបុ័ងការី", vi: "G1.Bánh mì cà ri", ja: "G1.レッドカレー＆バゲットセット", ko: "G1.레드카레 바게트 세트" }, price: 3.5, img: "img/IMG_2264.PNG" },
             { id: 702, name: { zh: "G2.柬式米粉湯法棍", en: "G2.Nom Banh Chok with Baguette", km: "G2.នំបុ័ងនំបញ្ចុក", vi: "G2.Bánh mì súp Khmer", ja: "G2.クメール伝統スープ＆バゲット", ko: "G2.크메រ 전통 바게트" }, price: 2.5, img: "img/IMG_2257set.PNG" },
-            EXTRA_BAGUETTE, EXTRA_CHICKEN, EXTRA_EGG, EXTRA_EGG_SOFT, EXTRA_EGG_GREEN, EXTRA_PLUM, EXTRA_COFFEE, EXTRA_LEMON_TEA
+            EXTRA_BAGUETTE, EXTRA_CHICKEN, EXTRA_SPRING_ROLL, EXTRA_EGG, EXTRA_EGG_SOFT, EXTRA_EGG_GREEN, EXTRA_PLUM, EXTRA_COFFEE, EXTRA_LEMON_TEA
         ]
     },
     {
@@ -669,7 +670,7 @@ const menuData = [
             { id: 802, name: { zh: "X2.雙槍雞腿飯+煎蛋", en: "X2.Double Chicken Leg Rice + Egg", km: "X2.បាយមាន់ភ្លៅពីរ+ពងទា", vi: "X2.Cơm 2 đùi gà + Trứng", ja: "X2.ダブルチキンレッグライス＆目玉焼き", ko: "X2.더블 닭다리 덮밥 + 계란후라이" }, price: 5.5, img: "img/IMG_2259.PNG" },
             { id: 803, name: { zh: "X3.洋蔥炒牛肉蓋飯+煎蛋", en: "X3.Stir-fried Beef w/ Onion Rice + Egg", km: "X3.បាយឆាសាច់គោខ្ទឹមបារាំង+ពងទា", vi: "X3.Cơm bò xào hành tây + Trứng", ja: "X3.牛肉と玉ねぎ炒め丼＆目玉焼き", ko: "X3.양파 소고기 덮밥 + 계란후라이" }, price: 3.5, img: "img/X3.png" },
             { id: 804, name: { zh: "X4.青椒炒牛肉蓋飯+煎蛋", en: "X4.Stir-fried Beef w/ Green Pepper Rice + Egg", km: "X4.បាយឆាសាច់គោម្ទេសផ្លោក+ពងទា", vi: "X4.Cơm bò xào ớt chuông + Trứng", ja: "X4.牛肉とピーマン炒め丼＆目玉焼き", ko: "X4.피망 소고기 덮밥 + 계란후라이" }, price: 4.0, img: "img/X4.png" },
-            SWAP_EGG, EXTRA_CHICKEN, EXTRA_EGG, EXTRA_EGG_SOFT, EXTRA_EGG_GREEN, EXTRA_PLUM, EXTRA_COFFEE, EXTRA_LEMON_TEA
+            SWAP_EGG, EXTRA_CHICKEN, EXTRA_SPRING_ROLL, EXTRA_EGG, EXTRA_EGG_SOFT, EXTRA_EGG_GREEN, EXTRA_PLUM, EXTRA_COFFEE, EXTRA_LEMON_TEA
         ]
     },
     {
@@ -678,6 +679,7 @@ const menuData = [
             { id: 906, name: { zh: "Y6.牛肉", en: "Y6.Beef", km: "Y6.សាច់គោ", vi: "Y6.Thịt bò", ja: "Y6.牛肉", ko: "Y6.소고기" }, price: 1.0, img: "img/IMG_2263.PNG" },
             { id: 907, name: { zh: "Y8.牛肉丸", en: "Y8.Beef Meatballs", km: "Y8.ប្រហិតសាច់គោ", vi: "Y8.Bò viên", ja: "Y8.牛肉団子", ko: "Y8.소고기 완자" }, price: 1.0, img: "img/NO.png" },
             { id: 901, name: { zh: "Y1.單隻炸雞腿", en: "Y1.Fried Chicken Leg", km: "Y1.ភ្លៅមាន់បំពង", vi: "Y1.Đùi gà chiên", ja: "Y1.フライドチキンレッグ(1本)", ko: "Y1.후라이드 닭다리(1개)" }, price: 2.5, img: "img/IMG_2316.PNG" },
+            { id: 909, name: { zh: "Y9.炸春捲", en: "Y9.Fried Spring Roll", km: "Y9.ណែមចៀន", vi: "Y9.Chả giò chiên", ja: "Y9.揚げ春巻き", ko: "Y9.튀김 춘권" }, price: 0.75, img: "img/SPRING_ROLL.png" },
             { id: 902, name: { zh: "Y2.煎蛋(全熟)", en: "Y2.Fried Egg (Well Done)", km: "Y2.ពងទាចៀន (ឆ្អិន)", vi: "Y2.Trứng chiên (Chín kỹ)", ja: "Y2.目玉焼き(良く焼き)", ko: "Y2.계란후라이(완숙)" }, price: 0.6, img: "img/EGG.PNG" },
             { id: 903, name: { zh: "Y4.煎蛋(半熟)", en: "Y4.Fried Egg (Over Easy)", km: "Y4.ពងទាចៀន (ជ័រភ្នៅ)", vi: "Y4.Trứng chiên (Lòng đào)", ja: "Y4.目玉焼き(半熟)", ko: "Y4.계란후라이(반숙)" }, price: 0.6, img: "img/EGG.PNG" },
             { id: 904, name: { zh: "Y5.蔥蛋", en: "Y5.Scallion Omelet", km: "Y5.ពងទាចៀនស្លឹកខ្ទឹម", vi: "Y5.Trứng chiên hành", ja: "Y5.ネギ入り卵焼き", ko: "Y5.파계란말이" }, price: 0.6, img: "img/segg.png" },
