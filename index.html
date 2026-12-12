@@ -461,7 +461,7 @@ const IS_DELIVERY_ENABLED = true;
 
 // --- 公寓配送配置 ---
 const ROOM_DELIVERY_START = 9; 
-const ROOM_DELIVERY_END = 14;   
+const ROOM_DELIVERY_END = 19;   
 const DELIVERY_FEE = 0.5;       
 const MIN_ROOM_AMOUNT = 2.0;    
 
@@ -598,6 +598,7 @@ const menuData = [
             { id: 104, name: { zh: "A4.越南牛肉湯泡麵", en: "A4.Beef Soup with Instant Noodle", km: "A4.ហ្វឺមីសាច់គោ", vi: "A4.Phở mì bò", ja: "A4.牛肉スープのインスタント麺", ko: "A4.소고기 국물 라면" }, price: 3, img: "img/IMG_2263.PNG" },
             { id: 105, name: { zh: "A5.越南牛肉湯泡飯", en: "A5.Beef Soup with Rice", km: "A5.បាយស៊ុបសាច់គោ", vi: "A5.Phở cơm bò", ja: "A5.牛肉クッパ風ライス", ko: "A5.소고기 국밥" }, price: 3, img: "img/IMG_2263.PNG" },
             { id: 106, name: { zh: "A6.越南牛肉粉絲", en: "A6.Beef Soup with Glass Noodles", km: "A6.ហ្វឺមីសរសៃកញ្ចក់សាច់គោ", vi: "A6.Phở miến bò", ja: "A6.牛肉スープの春雨麺", ko: "A6.소고기 당면 국수" }, price: 3.5, img: "img/IMG_2263.PNG" },
+            { id: 107, name: { zh: "A7.越南牛肉粿條", en: "A7.Beef Pho Soup with Khmer Noodle", km: "A7.ហ្វឺគុយទាវសាច់គោ", vi: "A7.Phở hủ tiếu bò", ja: "A7.牛肉フォースープのクィティオ", ko: "A7.소고기 쌀국수(쿠이티오)" }, price: 3, img: "img/IMG_2263.PNG" },
             EXTRA_BEEF, EXTRA_MEATBALL, EXTRA_CHICKEN, EXTRA_SPRING_ROLL, EXTRA_EGG, EXTRA_EGG_SOFT, EXTRA_EGG_GREEN, EXTRA_PLUM, EXTRA_COFFEE, EXTRA_LEMON_TEA
         ]
     },
@@ -609,6 +610,7 @@ const menuData = [
             { id: 203, name: { zh: "B3.高棉粿條湯泡麵", en: "B3.Khmer Instant Noodle Soup", km: "B3.មីគុយទាវ", vi: "B3.Hủ tiếu Khmer mì", ja: "B3.クメールスープのインスタント麺", ko: "B3.크메르 국물 라면" }, price: 2.5, img: "img/IMG_2258.PNG" },
             { id: 204, name: { zh: "B4.高棉粿條湯泡飯", en: "B4.Khmer Soup Rice", km: "B4.បាយស៊ុប", vi: "B4.Hủ tiếu Khmer cơm", ja: "B4.クメール風スープライス", ko: "B4.크메르 국밥" }, price: 2.5, img: "img/IMG_2258.PNG" },
             { id: 205, name: { zh: "B5.高棉粿條湯河粉", en: "B5.Khmer Soup Flat Noodles", km: "B5.គុយទាវសរសៃធំ", vi: "B5.Hủ tiếu Khmer bánh phở", ja: "B5.クメールスープのきしめん風ライスヌードル", ko: "B5.크메르 쌀국수(넓은면)" }, price: 2.5, img: "img/IMG_2258.PNG" },
+            { id: 206, name: { zh: "B6.高棉粿條湯粉絲", en: "B6.Khmer Soup with Glass Noodles", km: "B6.មីសរសៃកញ្ចក់ស៊ុប", vi: "B6.Hủ tiếu Khmer miến", ja: "B6.クメールスープの春雨麺", ko: "B6.크메르 당면 국수" }, price: 3, img: "img/IMG_2258.PNG" },
             EXTRA_BEEF, EXTRA_CHICKEN, EXTRA_SPRING_ROLL, EXTRA_EGG, EXTRA_EGG_SOFT, EXTRA_EGG_GREEN, EXTRA_PLUM, EXTRA_COFFEE, EXTRA_LEMON_TEA
         ]
     },
@@ -651,6 +653,7 @@ const menuData = [
             { id: 603, name: { zh: "F3.越式蟹肉餅湯泡飯", en: "F3.Crab Pork Cake Soup Rice", km: "F3.បាយស៊ុបខ្យងក្តាម", vi: "F3.Cơm riêu cua", ja: "F3.カニ肉団子スープライス", ko: "F3.게살 완탕 국밥" }, price: 2.5, img: "img/IMG_3001.PNG" },
             { id: 604, name: { zh: "F4.越式蟹肉餅湯河粉", en: "F4.Crab Pork Cake Flat Noodles", km: "F4.គុយទាវសរសៃធំខ្យងក្តាម", vi: "F4.Bánh phở riêu cua", ja: "F4.カニ肉団子スープのきしめん風ライスヌードル", ko: "F4.게살 완탕 쌀국수(넓은면)" }, price: 2.5, img: "img/IMG_3001.PNG" },
             { id: 605, name: { zh: "F5.越式蟹肉餅湯粿條", en: "F5.Crab Pork Cake Khmer Noodles", km: "F5.គុយទាវស៊ុបខ្យងក្តាម", vi: "F5.Hủ tiếu riêu cua", ja: "F5.カニ肉団子スープのクメール風ヌードル", ko: "F5.게살 완탕 쌀국수" }, price: 2.5, img: "img/IMG_3001.PNG" },
+            { id: 606, name: { zh: "F6.越式蟹肉餅湯粉絲", en: "F6.Crab Pork Cake Glass Noodles", km: "F6.មីសរសៃកញ្ចក់ស៊ុបខ្យងក្តាម", vi: "F6.Miến riêu cua", ja: "F6.カニ肉団子スープの春雨麺", ko: "F6.게살 완탕 당면 국수" }, price: 3, img: "img/IMG_3001.PNG" },
             EXTRA_CHICKEN, EXTRA_SPRING_ROLL, EXTRA_EGG, EXTRA_EGG_SOFT, EXTRA_EGG_GREEN, EXTRA_PLUM, EXTRA_COFFEE, EXTRA_LEMON_TEA
         ]
     },
@@ -684,7 +687,13 @@ const menuData = [
             { id: 903, name: { zh: "Y4.煎蛋(半熟)", en: "Y4.Fried Egg (Over Easy)", km: "Y4.ពងទាចៀន (ជ័រភ្នៅ)", vi: "Y4.Trứng chiên (Lòng đào)", ja: "Y4.目玉焼き(半熟)", ko: "Y4.계란후라이(반숙)" }, price: 0.6, img: "img/EGG.PNG" },
             { id: 904, name: { zh: "Y5.蔥蛋", en: "Y5.Scallion Omelet", km: "Y5.ពងទាចៀនស្លឹកខ្ទឹម", vi: "Y5.Trứng chiên hành", ja: "Y5.ネギ入り卵焼き", ko: "Y5.파계란말이" }, price: 0.6, img: "img/segg.png" },
             { id: 905, name: { zh: "Y3.越南短法棍(2個)", en: "Y3.Short Baguette (2 pcs)", km: "Y3.នំបុ័ង (2)", vi: "Y3.Bánh mì ngắn (2 cái)", ja: "Y3.ミニバゲット(2個)", ko: "Y3.미니 바게토(2개)" }, price: 0.5, img: "img/IMG_2583.PNG" },
-            { id: 1010, name: { zh: "Y7.酸梅湯", en: "Y7.Plum Juice", km: "Y7.ទឹកផ្លែជូរ", vi: "Y7.Nước xí muội", ja: "Y7.梅ジュース", ko: "Y7.매실차" }, price: 1.0, img: "img/PLUM.png" }
+            { id: 1010, name: { zh: "Y7.酸梅湯", en: "Y7.Plum Juice", km: "Y7.ទឹកផ្លែជូរ", vi: "Y7.Nước xí muội", ja: "Y7.梅ジュース", ko: "Y7.매실차" }, price: 1.0, img: "img/PLUM.png" },
+            { id: 910, name: { zh: "Y10.河粉", en: "Y10.Pho Noodles", km: "Y10.សរសៃហ្វឺ", vi: "Y10.Bánh phở", ja: "Y10.フォー麺", ko: "Y10.쌀국수 사리" }, price: 1.0, img: "img/NO.png" },
+            { id: 911, name: { zh: "Y11.白飯", en: "Y11.Steamed Rice", km: "Y11.បាយស", vi: "Y11.Cơm trắng", ja: "Y11.白ご飯", ko: "Y11.공기밥" }, price: 1.0, img: "img/NO.png" },
+            { id: 912, name: { zh: "Y12.粿條", en: "Y12.Khmer Noodles", km: "Y12.សរសៃគុយទាវ", vi: "Y12.Hủ tiếu", ja: "Y12.クィティオ麺", ko: "Y12.쿠이티오 사리" }, price: 1.0, img: "img/NO.png" },
+            { id: 913, name: { zh: "Y13.麵線", en: "Y13.Vermicelli", km: "Y13.នំបញ្ចុក", vi: "Y13.Bún", ja: "Y13.細米粉麺", ko: "Y13.버미셀리 사리" }, price: 1.0, img: "img/NO.png" },
+            { id: 914, name: { zh: "Y14.泡麵", en: "Y14.Instant Noodle", km: "Y14.មី", vi: "Y14.Mì gói", ja: "Y14.インスタント麺", ko: "Y14.라면 사리" }, price: 1.0, img: "img/NO.png" },
+            { id: 915, name: { zh: "Y15.粉絲", en: "Y15.Glass Noodles", km: "Y15.មីសរសៃកញ្ចក់", vi: "Y15.Miến", ja: "Y15.春雨", ko: "Y15.당면 사리" }, price: 1.25, img: "img/NO.png" }
         ]
     },
     {
@@ -1054,7 +1063,67 @@ function submitRoomOrder() {
     }
     localStorage.setItem('pholinlin_room_no', val);
     closeCustomModal();
+
+    // 寫死判斷：超過 13 點（13:00 起）改由 Grab 騎手送到大廳，需彈出確認框讓用戶輸入手機
+    const currentHour = new Date().getHours();
+    if (currentHour >= 13) {
+        showGrabLobbyModal(val);
+        return;
+    }
+
     executeSubmitOrder({ roomInfo: val });
+}
+
+function showGrabLobbyModal(roomInfo) {
+    const modal = document.getElementById('custom-modal');
+    const content = document.getElementById('custom-modal-content');
+    const savedPhone = localStorage.getItem('pholinlin_phone') || "";
+
+    const msgMap = {
+        zh: "老闆不外送，安排Grab騎手送到大廳，接受的話請輸入你的手機",
+        en: "Owner delivery is unavailable after 13:00. A Grab rider will deliver to the lobby. If accepted, please enter your phone number:",
+        km: "ហាងមិនដឹកជញ្ជូនផ្ទាល់ទេ នឹងរៀបចំ Grab ដឹកដល់ឡប់ប៊ី។ បើយល់ព្រម សូមបញ្ចូលលេខទូរស័ព្ទ៖",
+        vi: "Chủ quán không tự giao sau 13:00, sẽ đặt tài xế Grab giao xuống sảnh. Nếu đồng ý, vui lòng nhập SĐT của bạn:",
+        ja: "13時以降は店主配達を行わず、Grab配達員がロビーまでお届けします。よろしければ電話番号をご入力ください：",
+        ko: "13시 이후에는 사장님 직접 배달이 불가하여 Grab 기사가 로비로 배달합니다. 동의하시면 휴대폰 번호를 입력해주세요:"
+    };
+    const msgText = msgMap[currentLang] || msgMap.zh;
+    const confirmText = currentLang === 'zh' ? "接受並下單" : "Accept & Order";
+    const cancelText = currentLang === 'zh' ? "取消" : "Cancel";
+    const placeholderText = currentLang === 'zh' ? "請輸入手機號碼" : "Enter phone number";
+
+    content.innerHTML = `
+        <h3 style="margin-top:0; font-size:16px; color:#e65100;">🛵 大廳取餐確認</h3>
+        <p style="font-size:14px; color:#333; line-height:1.5; margin-bottom:14px;">${msgText}</p>
+        <input type="tel" id="modal-phone-input" placeholder="${placeholderText}"
+               style="width:100%; padding:10px; font-size:16px; border:1px solid #ddd; border-radius:8px; text-align:center; outline:none; margin-bottom:18px; box-sizing:border-box;">
+        <div style="display:flex; gap:10px;">
+            <button onclick="closeCustomModal()" style="flex:1; padding:10px; border:1px solid #ccc; background:#fff; border-radius:8px; font-size:14px; cursor:pointer;">${cancelText}</button>
+            <button id="btn-confirm-grab" style="flex:1; padding:10px; border:none; background:#ff5722; color:#fff; border-radius:8px; font-size:14px; font-weight:bold; cursor:pointer;">${confirmText}</button>
+        </div>
+    `;
+    modal.style.display = 'flex';
+    setTimeout(() => {
+        const inp = document.getElementById('modal-phone-input');
+        const btn = document.getElementById('btn-confirm-grab');
+        if (inp) {
+            inp.value = savedPhone;
+            inp.focus();
+        }
+        if (btn) btn.onclick = () => confirmGrabLobbyOrder(roomInfo);
+    }, 50);
+}
+
+function confirmGrabLobbyOrder(roomInfo) {
+    const inp = document.getElementById('modal-phone-input');
+    const phone = inp ? inp.value.trim() : "";
+    if (!phone) {
+        alert(currentLang === 'zh' ? "⚠️ 請輸入手機號碼！" : "⚠️ Phone number cannot be empty!");
+        return;
+    }
+    localStorage.setItem('pholinlin_phone', phone);
+    closeCustomModal();
+    executeSubmitOrder({ roomInfo: roomInfo, grabPhone: phone });
 }
 
 function showPlatformPicker() {
@@ -1101,6 +1170,7 @@ async function executeSubmitOrder(extraParams = {}) {
 
     try {
         const roomInfo = extraParams.roomInfo || localStorage.getItem('pholinlin_room_no') || "";
+        const grabPhone = extraParams.grabPhone || "";
         const selectedPlatform = extraParams.platform || "";
         const customerNote = (document.getElementById('order-note')?.value || "").trim();
 
@@ -1123,7 +1193,7 @@ async function executeSubmitOrder(extraParams = {}) {
         }
 
         let tgDisplayName = tgUser ? `${tgUser.first_name} (@${tgUser.username || '無'})` : "TG用戶";
-        let displayTable = (tableNo === 'room') ? `🏢 房間 / Phòng: ${roomInfo}` : 
+        let displayTable = (tableNo === 'room') ? (grabPhone ? `🏢 房間 / Phòng: ${roomInfo}\n🛵 Grab送大廳 / Giao sảnh\n📞 手機 / SĐT: ${grabPhone}` : `🏢 房間 / Phòng: ${roomInfo}`) : 
                            (tableNo === 'app') ? `🛵 外賣平台 / App: ${selectedPlatform}` :
                            (tableNo === 'out') ? "🥡 打包 / Mang về" : 
                            (tableNo === 'tg') ? `🤖 Telegram: ${tgDisplayName}` :
